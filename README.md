@@ -62,7 +62,7 @@ The project follows two complementary perspectives:
 | 03 | Lab-03-Group-Policy-and-Security-Configuration | Group Policy configuration and security-baseline experiments | [Completed](./Lab-03-Group-Policy-and-Security-Configuration) |
 | 04 | Lab-04-Service-Accounts-and-SPN-Experiments | Service identities and Service Principal Name exercises | [Completed](./Lab-04-Service-Accounts-and-SPN-Experiments) |
 | 05 | Lab-05-Ticket-001-New-Employee-Setup | Create a new employee `Sarah Johnson` to join the Finance Department | [Completed](./Lab-05-Ticket-001-New-Employee-Setup) |
-| 06 | Upcoming | - | - |
+| 06 | Lab-06-Ticket-002-Employee-OffBoarding | Disable the departing employee's Active Directory account and OUs | [Completed](./Lab-06-Ticket-002-Employee-OffBoarding) |
 
 ---
 ## Technologies and Tools
