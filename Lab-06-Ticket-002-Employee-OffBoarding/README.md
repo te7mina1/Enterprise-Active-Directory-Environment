@@ -1,5 +1,8 @@
 # AllSafe Active Directory - Employee Offboarding
 
+<img width="1536" height="1024" alt="ticket-AS-OFF-002-after-dashboard-illustration" src="https://github.com/user-attachments/assets/b42c98b3-285d-445d-87aa-127023fb439f" />
+
+
 <!---
 ![Windows
 Server](https://img.shields.io/badge/Windows_Server-Active_Directory-0078D4?style=for-the-badge&logo=windows)
@@ -99,11 +102,9 @@ I place the supplied screenshots in [Lab-06-Ticket-002-Employee-OffBoarding-Lab-
  | `01-account-details-cli.png`  |              Initial account details |
  | `02-sarah-johnson-properties.png`       |    Initial group membership |
  | `03-disabling-account.png`              |    Disable account action |
- | `04-revoke-department-access.png`       |    Group membership removal
-                                              confirmation |
+ | `04-revoke-department-access.png`       |    Group membership removal confirmation |
  | `05-group-access-removed.png`            |   Post-removal membership view |
-  `06-finance-security-verification.png`    |  Finance-Security membership
-                                              verification |
+ | `06-finance-security-verification.png`    |  Finance-Security membership verification |
  | `07-user-offboard-verification-cli.png`   |  CLI verification |
  | `08-user-offboard-verification-2-cli.png` |   Enabled and MemberOf verification |
  | `09-new-OU-for-disabled-users.png`      |    Disabled Users OU creation |
@@ -138,7 +139,7 @@ Suggested filenames: -
 
 See
 [`Ticket-002-Employee-Offboarding-Report.pdf`](./Ticket-002-Employee-Offboarding-Report.pdf)
-for the editable technical report and embedded evidence.
+for the technical report and embedded evidence.
 
 ------------------------------------------------------------------------
 
